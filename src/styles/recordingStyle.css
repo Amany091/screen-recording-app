@@ -1,0 +1,49 @@
+:root {
+  --primary-color: #4caf50;
+  --primary-color-hover: #45a049;
+}
+
+.screen-recorder {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  background: radial-gradient(
+    circle at top,
+    #eef4ff,
+    #ffffff 60%
+  );
+  border-radius: 15px;
+}
+
+.screen-timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: red;
+}
+
+.screen-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.screen-btns > button {
+  padding: 10px 20px;
+  border-radius: 45px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  background-color: #042773;
+  &:hover {
+    scale: 1.05;
+    transition: scale .3s ease-in-out;
+  };
+  &:disabled{
+    background-color: grey;
+    cursor: not-allowed;
+  }
+};
+
