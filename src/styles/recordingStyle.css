@@ -40,10 +40,10 @@
   &:hover {
     scale: 1.05;
     transition: scale .3s ease-in-out;
-  };
+  }
   &:disabled{
     background-color: grey;
     cursor: not-allowed;
   }
-};
+}
 
