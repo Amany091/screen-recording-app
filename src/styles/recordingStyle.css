@@ -37,15 +37,13 @@
   cursor: pointer;
   color: white;
   background-color: #042773;
-}
-
-.screen-btns > button:hover{
-  transform: scale(1.05);
-  transition: transform .3s ease-in-out;
-}
-
-.screen-btns > button:disabled {
-  background-color: grey;
-  cursor: not-allowed;
+  &:hover {
+    scale: 1.05;
+    transition: scale .3s ease-in-out;
+  }
+  &:disabled{
+    background-color: grey;
+    cursor: not-allowed;
+  }
 }
 
