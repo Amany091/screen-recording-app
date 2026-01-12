@@ -4,7 +4,7 @@ import AppRoutes from './routes/Routes';
 
 function App() {
   return (
-    <main>
+    <main className='app'>
       <section>
         <AppRoutes/>
       </section>

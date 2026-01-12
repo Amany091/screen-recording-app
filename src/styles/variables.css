@@ -1,0 +1,10 @@
+:root{
+    --primary-color: #570473;
+    --secondary-color: #f44336;
+    --background-color: #f0f0f0;
+    --button-padding: 10px 20px;
+    --button-border-radius: 5px;
+    --button-scale-hover: 1.05;
+    --button-hover:  #450366;
+    --button-transition-duration: 0.3s;
+}

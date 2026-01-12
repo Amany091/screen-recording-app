@@ -1,14 +1,8 @@
 .hero {
-  min-height: 80vh;
   display: flex;
-  align-items: center;
+  flex-direction: column;
   justify-content: center;
-  padding: 0 24px;
-  background: radial-gradient(
-    circle at top,
-    #eef4ff,
-    #ffffff 60%
-  );
+  align-items: center;
 }
 
 .hero-content {
@@ -22,7 +16,7 @@
   padding: 6px 14px;
   font-size: 14px;
   font-weight: 500;
-  color: #2563eb;
+  color: var(--primary-color);
   background-color: #e0e7ff;
   border-radius: 999px;
 }
@@ -36,14 +30,14 @@
 
 .hero-title span {
   display: block;
-  color: #2563eb;
+  color: var(--primary-color);
 }
 
 .hero-subtitle {
   margin-top: 20px;
   font-size: 18px;
   line-height: 1.6;
-  color: #475569;
+  color: #dce4ee;
 }
 
 .hero-btn {
@@ -52,20 +46,17 @@
   font-size: 16px;
   font-weight: 600;
   color: #ffffff;
-  background-color: #2563eb;
+  background-color: var(--primary-color);
   border: none;
   border-radius: 10px;
   cursor: pointer;
-  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  transition: transform var(--button-transition-duration) ease,
+   box-shadow var(--button-transition-duration) ease, 
+   background var(--button-transition-duration) ease;
 }
 
 .hero-btn:hover {
-  background-color: #1d4ed8;
+  background-color: var(--button-hover);
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
-}
-
-.hero-btn:active {
-  transform: translateY(0);
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 12px 30px rgba(176, 37, 235, 0.35);
 }
